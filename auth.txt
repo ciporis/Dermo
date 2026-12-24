@@ -2,3 +2,4 @@ Login
 Password
 Registration
 Log out
+Password recovery
