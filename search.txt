@@ -1,0 +1,3 @@
+Search by city
+Search by name
+Search by rating
